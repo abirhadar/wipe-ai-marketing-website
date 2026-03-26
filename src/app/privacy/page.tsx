@@ -246,8 +246,8 @@ export default function PrivacyPolicy() {
             </p>
             <ul className="list-none text-sm text-[var(--foreground)]" style={{ lineHeight: 1.8 }}>
               <li><strong>App:</strong> Wipe AI</li>
-              <li><strong>Email:</strong> support@wipeai.app</li>
-              <li><strong>Developer:</strong> Wipe AI</li>
+              <li><strong>Email:</strong> abir.hadar.15@gmail.com</li>
+              <li><strong>Developer:</strong> Abir Hadar</li>
             </ul>
           </section>
 
